@@ -1,0 +1,21 @@
+[project]
+name = "api-sitetech"
+version = "0.1.0"
+description = "Professional FastAPI Project Structure"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi[all]>=0.110.0",
+    "sqlalchemy[asyncio]>=2.0.0",
+    "pydantic-settings>=2.2.1",
+    "alembic>=1.13.1",
+    "asyncpg>=0.29.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["app/tests"]
+asyncio_mode = "auto"
